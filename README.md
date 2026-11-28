@@ -25,7 +25,8 @@ opens the menu. A game pad works too.
 
 ## Is it safe?
 
-The app is a full-screen window onto niiice.com/rogue: no ads, no tracking, no account. It asks only for
+The app is a full-screen window onto niiice.com/rogue: no ads, no account, nothing about you. (The game keeps a
+random id to tell new players from returning ones, and the board keeps the name you carve.) It asks only for
 internet access and vibration. Each release lists the APK's SHA-256, and every version is signed with the
 same key, so an update can only install over an app from here.
 
